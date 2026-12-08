@@ -272,6 +272,7 @@
     },
     {
       id: "orders",
+      showcase: "https://github.com/SudreScodeS/oBasiquinho-showcase",
       titleKey: "section.orders.title",
       descKey: "section.orders.desc",
       slides: [
