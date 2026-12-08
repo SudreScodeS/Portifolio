@@ -25,6 +25,15 @@ Unimos produto, engenharia e entrega prática para o dia a dia do negócio.
 - Scheduling systems (clinics, salons, consultancies)
 - Custom software (dashboards, AI workflows, business-specific flows)
 
+## More projects (public on GitHub unless noted)
+
+- apptabs: TypeScript app exploring a reusable tabs-and-modules architecture
+- Logo Replacer Pro: Python command-line tool that replaces logos on products
+- Estoque: school inventory system (HTML + Python)
+- Ezra: front-end experiment in CSS and JavaScript (private repository)
+- Farol: working traffic light in plain HTML, CSS, and JavaScript
+- EcoLife: environmental awareness platform built for Future Fest
+
 ## Reference pricing (BRL; USD shown on English locale)
 
 Ranges are starting references; final price depends on scope.
@@ -44,7 +53,7 @@ Table prices do not include hosting, database, or maintenance (billed separately
 ## Contact
 
 Prefer WhatsApp or email to align scope, timeline, and budget.
-Homepage sections: About, Services, Ideals, Work, Pricing, Contact.
+Homepage sections: About, Services, Ideals, Work, More projects, Pricing, Contact.
 
 ## Optional
 

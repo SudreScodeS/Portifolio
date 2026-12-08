@@ -29,7 +29,7 @@ assets/              # logos SUDRA, screenshots, favicon
 
 ## Seções
 
-Sobre · O que fazemos · Ideais · Trabalhos (carrosséis) · Preços · Contato
+Sobre · O que fazemos · Ideais · Trabalhos (carrosséis) · Outros projetos · Preços · Contato
 
 ## Projetos → carrosséis
 
@@ -40,3 +40,7 @@ Sobre · O que fazemos · Ideais · Trabalhos (carrosséis) · Preços · Contat
 | Elitium-ERP | **ERP** |
 | GeSis Agenda / AgSys | **Agendamento** |
 | PlanAI (app) | **Personalizado** |
+
+## Outros projetos
+
+Cards sem screenshot (apptabs, Logo Replacer Pro, Estoque, Ezra, Farol, EcoLife) na seção `#more` do `index.html`; textos em `js/i18n.js` (`more.*`).
