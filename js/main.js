@@ -300,6 +300,7 @@
     },
     {
       id: "erp",
+      showcase: "https://github.com/SudreScodeS/Elitium-ERP-showcase",
       titleKey: "section.erp.title",
       descKey: "section.erp.desc",
       wip: true,
@@ -329,6 +330,7 @@
     },
     {
       id: "scheduling",
+      showcase: "https://github.com/SudreScodeS/GeSys-showcase",
       titleKey: "section.scheduling.title",
       descKey: "section.scheduling.desc",
       wip: true,
@@ -604,7 +606,15 @@
       section.descKey +
       '">' +
       escapeHtml(t(section.descKey)) +
-      '</p></div><div class="carousel" data-carousel="' +
+      "</p>" +
+      (section.showcase
+        ? '<a class="work-showcase" href="' +
+          escapeHtml(section.showcase) +
+          '" target="_blank" rel="noopener noreferrer" data-i18n="carousel.showcase">' +
+          escapeHtml(t("carousel.showcase")) +
+          "</a>"
+        : "") +
+      '</div><div class="carousel" data-carousel="' +
       section.id +
       '" aria-roledescription="carousel"><div class="carousel-stage">' +
       prevBtn +

@@ -27,13 +27,12 @@ Unimos produto, engenharia e entrega prática para o dia a dia do negócio.
 
 ## More projects (public on GitHub unless noted)
 
-- apptabs: TypeScript app exploring a reusable tabs-and-modules architecture
+- Checkmate-Defense: chess-piece tower defense game in Godot 4, in development (private code; public showcase: https://github.com/SudreScodeS/Checkmate-Defense-showcase)
 - Logo Replacer Pro: Python command-line tool that replaces logos on products
 - Estoque: school inventory system (HTML + Python)
 - Ezra: internship-listing web platform with AI job recommendations and a career chatbot (private code; public showcase: https://github.com/SudreScodeS/Ezra-showcase)
 - Farol: working traffic light in plain HTML, CSS, and JavaScript
 - EcoLife: environmental awareness platform built for Future Fest
-- Checkmate-Defense: chess-piece tower defense game in Godot 4, in development (private code; public showcase: https://github.com/SudreScodeS/Checkmate-Defense-showcase)
 
 ## Reference pricing (BRL; USD shown on English locale)
 

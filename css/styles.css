@@ -2433,3 +2433,26 @@ samp {
 html[data-theme="dark"] .more-link {
   color: var(--brand-text);
 }
+
+.work-showcase {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--brand);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.work-showcase:hover {
+  color: var(--brand-hover);
+}
+
+.work-showcase:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"] .work-showcase {
+  color: var(--brand-text);
+}
