@@ -3,7 +3,7 @@
 > Sites, sistemas de pedidos, ERP/CRM, agendamento e software sob medida.
 > Marca da SudreScodeS. Atendimento em português e inglês.
 
-Site: https://zdtecnologia.com.br/
+Site: https://sudrescodes.github.io/Portifolio/
 Email: contato@sudra.com.br
 WhatsApp: https://wa.me/5511999783889
 GitHub (sócio): https://github.com/SudreScodeS
@@ -48,6 +48,6 @@ Homepage sections: About, Services, Ideals, Work, Pricing, Contact.
 
 ## Optional
 
-- [Homepage](https://zdtecnologia.com.br/): full portfolio
-- [Sitemap](https://zdtecnologia.com.br/sitemap.xml)
-- [robots.txt](https://zdtecnologia.com.br/robots.txt)
+- [Homepage](https://sudrescodes.github.io/Portifolio/): full portfolio
+- [Sitemap](https://sudrescodes.github.io/Portifolio/sitemap.xml)
+- [robots.txt](https://sudrescodes.github.io/Portifolio/robots.txt)

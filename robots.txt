@@ -1,5 +1,5 @@
 # SUDRA — crawlers (search + AI)
-# LLM summary: https://zdtecnologia.com.br/llms.txt
+# LLM summary: https://sudrescodes.github.io/Portifolio/llms.txt
 
 User-agent: GPTBot
 Allow: /
@@ -31,4 +31,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://zdtecnologia.com.br/sitemap.xml
+Sitemap: https://sudrescodes.github.io/Portifolio/sitemap.xml
