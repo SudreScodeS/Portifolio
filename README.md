@@ -15,7 +15,7 @@ index.html
 css/styles.css      # tokens do Guia de Marca SUDRA
 js/i18n.js           # strings PT/EN + locale + tema
 js/main.js           # slides, carrosséis, preços, contato
-brand/               # guia PDF + SVGs oficiais
+brand/               # guia (PDF + BRAND.md) + SVGs oficiais
 assets/              # logos SUDRA, screenshots, favicon
 ```
 
@@ -23,7 +23,7 @@ assets/              # logos SUDRA, screenshots, favicon
 
 - Lockup: `assets/sudra-lockup-light.svg` / `sudra-lockup-dark.svg`
 - Ícone: `assets/sudra-icon-light.svg` / `sudra-icon-dark.svg`
-- Guia: `brand/SUDRA-Guia-de-Marca.pdf`
+- Guia: `brand/SUDRA-Guia-de-Marca.pdf` (PDF) e `brand/BRAND.md` (versão em texto, para IAs e leitura rápida)
 - Tipografia: Work Sans + JetBrains Mono
 - Contato: `contato@sudra.com.br`
 

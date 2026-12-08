@@ -1,20 +1,20 @@
 # SUDRA Technologies
 
 > Sites, sistemas de pedidos, ERP/CRM, agendamento e software sob medida.
-> Marca da SudreScodeS. Atendimento em português e inglês.
+> by SudreScodeS. Atendimento em português e inglês.
 
 Site: https://sudrescodes.github.io/Portifolio/
 Email: contato@sudra.com.br
 WhatsApp: https://wa.me/5511999783889
-GitHub (sócio): https://github.com/SudreScodeS
+GitHub (by SudreScodeS): https://github.com/SudreScodeS
 
 ## About
 
-SUDRA is the brand of SudreScodeS.
+SUDRA is by SudreScodeS.
 We build practical digital products for Brazilian businesses: clear scope,
 realistic timelines, and negotiable investment based on needs.
 
-A SUDRA é a marca da SudreScodeS.
+A SUDRA é by SudreScodeS.
 Unimos produto, engenharia e entrega prática para o dia a dia do negócio.
 
 ## Services
