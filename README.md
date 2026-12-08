@@ -43,4 +43,4 @@ Sobre · O que fazemos · Ideais · Trabalhos (carrosséis) · Outros projetos �
 
 ## Outros projetos
 
-Cards sem screenshot (apptabs, Logo Replacer Pro, Estoque, Ezra, Farol, EcoLife) na seção `#more` do `index.html`; textos em `js/i18n.js` (`more.*`).
+Cards sem screenshot (apptabs, Logo Replacer Pro, Estoque, Ezra, Farol, EcoLife, Checkmate-Defense; os de código privado apontam para o repo `-showcase`) na seção `#more` do `index.html`; textos em `js/i18n.js` (`more.*`).
