@@ -1,7 +1,7 @@
 # SUDRA Technologies
 
 > Sites, sistemas de pedidos, ERP/CRM, agendamento e software sob medida.
-> Sociedade entre SudreScodeS e Dtech Labs. Atendimento em português e inglês.
+> Marca da SudreScodeS. Atendimento em português e inglês.
 
 Site: https://zdtecnologia.com.br/
 Email: contato@sudra.com.br
@@ -10,11 +10,11 @@ GitHub (sócio): https://github.com/SudreScodeS
 
 ## About
 
-SUDRA is the brand of the partnership between SudreScodeS and Dtech Labs.
+SUDRA is the brand of SudreScodeS.
 We build practical digital products for Brazilian businesses: clear scope,
 realistic timelines, and negotiable investment based on needs.
 
-A SUDRA é a marca da sociedade entre SudreScodeS e Dtech Labs.
+A SUDRA é a marca da SudreScodeS.
 Unimos produto, engenharia e entrega prática para o dia a dia do negócio.
 
 ## Services
