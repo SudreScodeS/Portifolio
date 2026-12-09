@@ -2435,17 +2435,26 @@ html[data-theme="dark"] .more-link {
 }
 
 .work-showcase {
-  display: inline-block;
-  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  margin-top: 14px;
+  padding: 0 20px;
   color: var(--brand);
   font-size: 0.95rem;
   font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 2px;
+  text-decoration: none;
+  border: 1px solid var(--brand);
+  border-radius: var(--radius);
+  transition: background-color 120ms var(--ease-soft), transform 120ms var(--ease-soft);
 }
 
 .work-showcase:hover {
-  color: var(--brand-hover);
+  background: var(--bg-subtle);
+}
+
+.work-showcase:active {
+  transform: translateY(1px);
 }
 
 .work-showcase:focus-visible {
